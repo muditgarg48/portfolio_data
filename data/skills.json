@@ -1,164 +1,98 @@
 {
     "_meta": {
-        "description": "This file contains the technical skills organized by category. Skills are categorized into programming languages, frameworks, databases, cloud providers, tools/libraries, and IDEs.",
+        "description": "Mudit Garg's technical skills, grouped by category. Each skill lists the skills it leads to (`leads_to`): the languages, tools or technologies it is built on or used together with in Mudit's work. Skills are also grouped into domains (areas of work such as Backend or AI / ML), listed under `domains`; a skill's `domain` is its main area, and a skill without a `domain` (the languages) is used across several areas. Refer to skills by `name`, not `id`. `icon` is a logo URL for the website and carries no meaning.",
         "data_type": "technical_skills",
         "fields": {
-            "name": "Skill name (technology/framework/tool/language name)",
-            "icon": "URL to the icon/logo of the skill"
+            "id": "Identifier used to link skills together",
+            "name": "Skill name",
+            "domain": "Main area of work this skill belongs to (frontend, backend, data = databases, ai-ml, mobile, cloud-devops, embedded, automation)",
+            "leads_to": "Skills (by id) that this one is built on or used together with in Mudit's work",
+            "icon": "Logo URL for the website; not meaningful"
         },
         "categories": {
-            "Languages": "Programming languages skills",
-            "Frameworks": "Software frameworks and libraries skills",
-            "Databases": "Database management systems skills",
-            "Cloud Providers": "Cloud Service providers skills",
-            "Tools and Libraries": "Development tools and libraries skills",
-            "IDEs": "Code editors and IDEs skills"
+            "Languages": "Programming and markup languages Mudit Garg knows",
+            "Frameworks": "Frontend, backend and mobile frameworks Mudit Garg has built with",
+            "Runtimes and Protocols": "Runtimes and communication protocols Mudit Garg works with",
+            "Databases": "Databases and data platforms Mudit Garg has used",
+            "AI and ML": "AI, machine learning and LLM skills and tools Mudit Garg has used",
+            "Cloud and DevOps": "Cloud providers, containers and DevOps tools Mudit Garg has used",
+            "Tools and Libraries": "Libraries, build tools, ORMs and automation tools Mudit Garg has used",
+            "Embedded and Hardware": "Embedded and hardware platforms Mudit Garg has worked with"        },
+        "domains": {
+            "frontend": { "name": "Frontend", "leads_to": ["react", "vue", "tailwind", "bootstrap", "electron"] },
+            "backend": { "name": "Backend", "leads_to": ["fastapi", "express", "flask", "spring-boot"] },
+            "data": { "name": "Databases", "leads_to": ["postgresql", "mongodb", "redis", "firebase", "supabase"] },
+            "ai-ml": { "name": "AI / ML", "leads_to": ["rag", "llms", "tensorflow", "opencv", "mediapipe", "numpy"] },
+            "mobile": { "name": "Mobile", "leads_to": ["flutter"] },
+            "cloud-devops": { "name": "Cloud & DevOps", "leads_to": ["gcp", "aws", "docker", "git"] },
+            "embedded": { "name": "Embedded & IoT", "leads_to": ["arduino"] },
+            "automation": { "name": "Automation", "leads_to": ["playwright"] }
         }
     },
     "skills": {
         "Languages": [
-            {
-                "name": "Java",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
-            },
-            {
-                "name": "Python",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-            },
-            {
-                "name": "C++",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
-            },
-            {
-                "name": "Dart",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"
-            },
-            {
-                "name": "SQL",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
-            },
-            {
-                "name": "HTML5",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-            },
-            {
-                "name": "CSS3",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-            },
-            {
-                "name": "JavaScript",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg"
-            },
-            {
-                "name": "TypeScript",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
-            }
+            { "id": "html5", "name": "HTML5", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },
+            { "id": "css3", "name": "CSS3", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" },
+            { "id": "javascript", "name": "JavaScript", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" },
+            { "id": "typescript", "name": "TypeScript", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" },
+            { "id": "python", "name": "Python", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" },
+            { "id": "java", "name": "Java", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" },
+            { "id": "dart", "name": "Dart", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" },
+            { "id": "cpp", "name": "C++", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" },
+            { "id": "sql", "name": "SQL", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" }
         ],
         "Frameworks": [
-            {
-                "name": "Spring",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
-            },
-            {
-                "name": "Flutter",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
-            },
-            {
-                "name": "React",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-            },
-            {
-                "name": "Tailwind",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
-            },
-            {
-                "name": "Next",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"
-            },
-            {
-                "name": "Express",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
-            },
-            {
-                "name": "Flask",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"
-            }
+            { "id": "react", "name": "React", "domain": "frontend", "leads_to": ["nextjs", "redux", "vite", "javascript", "typescript", "html5"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
+            { "id": "nextjs", "name": "Next.js", "domain": "frontend", "leads_to": ["typescript"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
+            { "id": "vue", "name": "Vue", "domain": "frontend", "leads_to": ["javascript", "html5"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" },
+            { "id": "tailwind", "name": "Tailwind CSS", "domain": "frontend", "leads_to": ["css3"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" },
+            { "id": "bootstrap", "name": "Bootstrap", "domain": "frontend", "leads_to": ["css3", "html5"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" },
+            { "id": "electron", "name": "Electron", "domain": "frontend", "leads_to": ["javascript"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" },
+            { "id": "fastapi", "name": "FastAPI", "domain": "backend", "leads_to": ["python", "websockets"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" },
+            { "id": "express", "name": "Express", "domain": "backend", "leads_to": ["nodejs"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" },
+            { "id": "flask", "name": "Flask", "domain": "backend", "leads_to": ["python"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" },
+            { "id": "spring-boot", "name": "Spring Boot", "domain": "backend", "leads_to": ["java"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" },
+            { "id": "flutter", "name": "Flutter", "domain": "mobile", "leads_to": ["dart", "firebase"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" }
+        ],
+        "Runtimes and Protocols": [
+            { "id": "nodejs", "name": "Node.js", "domain": "backend", "leads_to": ["javascript", "typescript", "websockets"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
+            { "id": "websockets", "name": "WebSockets", "domain": "backend" }
         ],
         "Databases": [
-            {
-                "name": "PostgreSQL",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
-            },
-            {
-                "name": "MongoDB",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
-            },
-            {
-                "name": "Firebase",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
-            },
-            {
-                "name": "Redis",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
-            }
+            { "id": "postgresql", "name": "PostgreSQL", "domain": "data", "leads_to": ["sql", "postgis", "prisma"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
+            { "id": "postgis", "name": "PostGIS", "domain": "data" },
+            { "id": "mongodb", "name": "MongoDB", "domain": "data", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" },
+            { "id": "redis", "name": "Redis", "domain": "data", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" },
+            { "id": "firebase", "name": "Firebase", "domain": "data", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" },
+            { "id": "supabase", "name": "Supabase", "domain": "data", "leads_to": ["postgresql"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" }
         ],
-        "Cloud Providers": [
-            {
-                "name": "Google Cloud Platform (GCP)",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
-            },
-            {
-                "name": "Amazong Web Services (AWS)",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
-            },
-            {
-                "name": "Supabase",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
-            }
+        "AI and ML": [
+            { "id": "rag", "name": "RAG (Retrieval-Augmented Generation)", "domain": "ai-ml", "leads_to": ["llms", "langchain", "knowledge-graphs"] },
+            { "id": "llms", "name": "LLMs", "domain": "ai-ml", "leads_to": ["ollama", "vllm"] },
+            { "id": "knowledge-graphs", "name": "Knowledge Graphs", "domain": "ai-ml", "leads_to": ["llms"] },
+            { "id": "ollama", "name": "Ollama", "domain": "ai-ml", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" },
+            { "id": "vllm", "name": "vLLM", "domain": "ai-ml", "leads_to": ["python"] },
+            { "id": "langchain", "name": "LangChain", "domain": "ai-ml", "leads_to": ["python"] },
+            { "id": "tensorflow", "name": "TensorFlow", "domain": "ai-ml", "leads_to": ["python"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" },
+            { "id": "opencv", "name": "OpenCV", "domain": "ai-ml", "leads_to": ["python"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" },
+            { "id": "mediapipe", "name": "MediaPipe", "domain": "ai-ml", "leads_to": ["python"] },
+            { "id": "numpy", "name": "NumPy", "domain": "ai-ml", "leads_to": ["python"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" }
+        ],
+        "Cloud and DevOps": [
+            { "id": "gcp", "name": "Google Cloud", "domain": "cloud-devops", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" },
+            { "id": "aws", "name": "AWS", "domain": "cloud-devops", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
+            { "id": "docker", "name": "Docker", "domain": "cloud-devops", "leads_to": ["kubernetes"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" },
+            { "id": "kubernetes", "name": "Kubernetes", "domain": "cloud-devops", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" },
+            { "id": "git", "name": "Git", "domain": "cloud-devops", "leads_to": ["github-pages"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" },
+            { "id": "github-pages", "name": "GitHub Pages", "domain": "cloud-devops", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
         ],
         "Tools and Libraries": [
-            {
-                "name": "Git",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-            },
-            {
-                "name": "Docker",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
-            },
-            {
-                "name": "Kubernetes",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg"
-            },
-            {
-                "name": "Prisma",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
-            },
-            {
-                "name": "Tensorflow",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg"
-            },
-            {
-                "name": "OpenCV",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg"
-            }
+            { "id": "redux", "name": "Redux", "domain": "frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" },
+            { "id": "vite", "name": "Vite", "domain": "frontend", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" },
+            { "id": "prisma", "name": "Prisma", "domain": "data", "leads_to": ["typescript"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" },
+            { "id": "playwright", "name": "Playwright", "domain": "automation", "leads_to": ["python"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" }
         ],
-        "IDEs": [
-            {
-                "name": "Visual Studio Code",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
-            },
-            {
-                "name": "IntelliJ IDEA",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
-            },
-            {
-                "name": "Android Studio",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg"
-            },
-            {
-                "name": "Jupyter Notebook",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg"
-            }
-        ]
-    }
+        "Embedded and Hardware": [
+            { "id": "arduino", "name": "Arduino", "domain": "embedded", "leads_to": ["cpp"], "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" }
+        ]    }
 }
