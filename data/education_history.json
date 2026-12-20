@@ -11,7 +11,8 @@
             "logo": "URL of the institution's logo",
             "start": "Start date (e.g., 'Sept '21')",
             "end": "End date (e.g., 'Jun '24')",
-            "desc": "Array of achievements, coursework, and highlights"
+            "desc": "Array of achievements, coursework, and highlights",
+            "geo": "Where you were while studying here: { city, host (the label shown, like a domain: dublin.ie), lat, lng of the city centre }. City level only. Missing = the entry still shows, without a place."
         }
     },
     "educations": [
@@ -20,6 +21,7 @@
             "degree": "Masters in Engineering (M.A.I.)",
             "major": "Software Engineering",
             "location": "Dublin, Ireland",
+            "geo": { "city": "Dublin", "host": "dublin.ie", "lat": 53.3498, "lng": -6.2603 },
             "website": "https://www.tcd.ie",
             "logo": "https://www.tcd.ie/media/tcd/identity/images/Trinity-logo-White.png",
             "start": "Sept '23",
@@ -35,6 +37,7 @@
             "degree": "Bachelors in Engineering (B.A.I.)",
             "major": "Computer Engineering",
             "location": "Dublin, Ireland",
+            "geo": { "city": "Dublin", "host": "dublin.ie", "lat": 53.3498, "lng": -6.2603 },
             "website": "https://www.tcd.ie",
             "logo": "https://www.tcd.ie/media/tcd/identity/images/Trinity-logo-White.png",
             "start": "Sept '21",
@@ -50,6 +53,7 @@
             "degree": "Bachelors in Technology (B.Tech.)",
             "major": "Computer Engineering",
             "location": "Patiala, Punjab, India",
+            "geo": { "city": "Patiala", "host": "patiala.in", "lat": 30.3398, "lng": 76.3869 },
             "website": "https://www.thapar.edu",
             "logo": "https://d2lk14jtvqry1q.cloudfront.net/media/small_Thapar_Institute_of_Engineering_and_Technology_Thapar_University_06036259ee_6f106c6e8b_15190eeeb2_65b1d7ffa3.png",
             "start": "Aug '19",
@@ -65,6 +69,7 @@
             "degree": "Higher Secondary Education (CISCE Board)",
             "major": "STEM with Computer Science",
             "location": "Kanpur, UP, India",
+            "geo": { "city": "Kanpur", "host": "kanpur.in", "lat": 26.4499, "lng": 80.3319 },
             "website": "https://seniorwing.shskanpur.com",
             "logo": "https://seniorwing.shskanpur.com/images/Sheiling-House-Logo-2.png",
             "start": "",

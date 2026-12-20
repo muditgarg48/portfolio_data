@@ -5,21 +5,26 @@
         "fields": {
             "name": "Company name",
             "domain": "Company domain/website identifier",
+            "logo": "URL of the company's logo (a transparent PNG or SVG reads best). Optional.",
             "website": "Company official website URL",
             "role": "Job title/position held",
             "desc": "Array of job responsibilities and achievements",
             "start": "Start date of the position",
             "end": "End date of the position",
             "tech": "Array of technologies/tools used in this role",
-            "testimonials": "Array of testimonials from managers/colleagues/clients containing testimonial text, and links"
+            "testimonials": "Array of testimonials from managers/colleagues/clients containing testimonial text, and links",
+            "geo": "Where you were while doing this job: { city, host (the label shown, like a domain: dublin.ie), lat, lng of the city centre }. City level only. Leave it out for work with no single place (freelance, clients anywhere).",
+            "team_geo": "Optional, same shape as geo: where the team was when the work was remote from elsewhere. Drawn as a link, not a move."
         }
     },
     "experiences": [
         {
             "name": "General Motors",
             "domain": "gm.com",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/5/57/General_motors_logo_with_wordmark.svg",
             "mode": "Hybrid",
             "location": "Dublin, Ireland",
+            "geo": { "city": "Dublin", "host": "dublin.ie", "lat": 53.3498, "lng": -6.2603 },
             "website": "https://gm.com",
             "role": "Software Engineer Intern",
             "desc": [
@@ -56,15 +61,18 @@
                     "by": {
                         "name": "Vaibhav Aher",
                         "role": "Mentor/Fellow Software Engineer"
-                    }    
+                    }
                 }
             ]
         },
         {
             "name": "Gravitad Systems S.L.",
             "domain": "gravitad.com",
+            "logo": "https://gravitad.com/wp-content/uploads/2026/01/white-logo.png",
             "mode": "Remote",
             "location": "Ireland",
+            "geo": { "city": "Dublin", "host": "dublin.ie", "lat": 53.3498, "lng": -6.2603 },
+            "team_geo": { "city": "Las Palmas", "host": "las-palmas.es", "lat": 28.1289, "lng": -15.4349 },
             "website": "https://gravitad.com",
             "role": "Systems Software Consultant",
             "desc": [
@@ -80,12 +88,38 @@
                 "Prompt Engineering"
             ],
             "testimonials": []
-        }, 
+        },
+        {
+            "name": "Gravitad Systems S.L.",
+            "domain": "gravitad.com",
+            "logo": "https://gravitad.com/wp-content/uploads/2026/01/white-logo.png",
+            "mode": "Remote",
+            "location": "Ireland",
+            "geo": { "city": "Dublin", "host": "dublin.ie", "lat": 53.3498, "lng": -6.2603 },
+            "team_geo": { "city": "Las Palmas", "host": "las-palmas.es", "lat": 28.1289, "lng": -15.4349 },
+            "website": "https://gravitad.com",
+            "role": "Software Engineer - Frontend & AI",
+            "desc": [
+                "Built and maintained front-end features for client-facing products, focusing on performance, accessibility and a maintainable component architecture.",
+                "Integrated LLM-powered features and AI-assisted workflows into products and internal tooling, from prompt design through to production rollout.",
+                "Used AI coding agents to speed up delivery while keeping code review, testing and quality standards in place."
+            ],
+            "start": "Jan '26",
+            "end": "Aug '26",
+            "tech": [
+                "React",
+                "TypeScript",
+                "LLM Integration",
+                "Prompt Engineering",
+                "Claude Code"
+            ],
+            "testimonials": []
+        },
         {
             "name": "Self Employed",
             "domain": "muditgarg48.github.io",
             "mode": "Remote",
-            "location": "India",
+            "location": "Remote",
             "website": "https://muditgarg48.github.io",
             "role": "Software Engineer, Consultant and Freelancer",
             "desc": [
@@ -102,6 +136,30 @@
                 "Internal Tool Development",
                 "System Architecture",
                 "Software Consultation"
+            ],
+            "testimonials": []
+        },
+        {
+            "name": "Psitech Consultancy",
+            "domain": "psitech.co.in",
+            "logo": "https://psitech.co.in/assets/logo-horizontal-egreen-dark.webp",
+            "mode": "On-site",
+            "location": "New Delhi, India",
+            "geo": { "city": "New Delhi", "host": "new-delhi.in", "lat": 28.6139, "lng": 77.209 },
+            "website": "https://psitech.co.in",
+            "role": "Forward Deployed AI/ML Engineer",
+            "desc": [
+                "Forward deployed on behalf of Psitech with the Weapon and Electronic Systems Engineering Establishment (WESEE), Indian Navy, New Delhi, embedded with its teams to take AI/ML capabilities from requirement to deployment across its projects.",
+                "Working directly with engineers and stakeholders on-site to scope problems, build and evaluate models, and integrate them into existing systems.",
+                "Bridging Psitech's deep-tech defence work and WESEE's engineering programmes, turning feedback from the field into model and product improvements."
+            ],
+            "start": "Aug '26",
+            "end": "Present",
+            "tech": [
+                "Python",
+                "Machine Learning",
+                "Deep Learning",
+                "LLM Integration"
             ],
             "testimonials": []
         }
