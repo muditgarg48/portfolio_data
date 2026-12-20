@@ -6,8 +6,8 @@
             "intro_para": "Main professional introduction paragraph - summarizes career goals, skills, and work ethic",
             "basic_info": "Array of key professional status items (Work Status, Based In, Work Authorizations, Open to Relocation)",
             "contact_info": "Contact links array with title and URL for LinkedIn, GitHub, Email, Portfolio Website",
-            "currently": "Current projects or work being actively pursued",
-            "recently_concluded": "Recent activities or projects that have concluded",
+            "currently": "Current projects or work being actively pursued. Each item: text (markers like [1] point at links by position), links, and name (a short lowercase handle for the activity, e.g. 'hive')",
+            "recently_concluded": "Recent activities or projects that have concluded. Same shape as currently: text, links, name",
             "outer_para": "Closing paragraph with call to action for collaboration",
             "portrait_link": "URL to profile portrait image",
             "my_quote": "Personal quote that reflects the owner's mindset"
@@ -22,12 +22,7 @@
             },
             {
                 "title": "Based In",
-                "content": "Ireland"
-            },
-            {
-                "title": "Work Authorizations",
-                "content": "Ireland; India",
-                "footer": "Stamp 1G (till end 2026); Citizenship"
+                "content": "India"
             },
             {
                 "title": "Open to Relocation",
@@ -54,13 +49,15 @@
         ],
         "currently": [
             {
-                "text": "Actively handling the end-to-end operations and engineering of Hive [1], a real-time topic based internet town square. As of June'26, successfully handling 40+ users and 2.8k+ messages with $0 operational costs [2]",
+                "name": "hive",
+                "text": "Actively handling the end-to-end operations and engineering of Hive [1], a real-time topic based internet town square. As of June'26, successfully handling 140+ users and 2.8k+ messages with $0 operational costs [2]",
                 "links": [
                     "https://onhive.app",
                     "https://onhive.app/wall"
                 ]
             },
             {
+                "name": "freelance",
                 "text": "Providing end-to-end engineering services on a project basis in every major tech areas like cross platform software development, system architecture designing, AI projects, database management, hosting and maintenance services and software consultations to small businesses and startups [1].",
                 "links": [
                     "https://muditgarg48.vercel.app"
@@ -69,6 +66,7 @@
         ],
         "recently_concluded": [
             {
+                "name": "tanukrit",
                 "text": "Concluded the work on one my client's online presence including their website, SEO [1] and initiated a long-term partnership for their website maintenance and hosting services [2]",
                 "links": [
                     "https://muditgarg48.vercel.app/works/tanukrit",
@@ -76,6 +74,7 @@
                 ]
             },
             {
+                "name": "dsa-prep",
                 "text": "Concluded my journey of sharpening my skills in the fields of Data Structures, Algorithms, System Architecture Design and Low Level Programming via online platforms like Leetcode and HelloInterview",
                 "links": []
             }
